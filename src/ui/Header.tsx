@@ -8,7 +8,7 @@ interface HeaderProps {
 
 function Header({ leftContent, centerContent, rightContent }: HeaderProps) {
     return (
-        <header className="flex flex-row justify-between items-center p-2 bg-gray-100">
+        <header className="flex flex-row justify-between items-center p-2 bg-gray-100 min-h-[32px]">
             <div className="flex-1 flex justify-start">
                 {leftContent}
             </div>

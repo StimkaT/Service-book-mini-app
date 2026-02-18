@@ -12,7 +12,6 @@ function CarProfile() {
                     className="w-[80px] h-[80px] rounded-full object-cover flex-none"
                 />
 
-                {/* Текст справа */}
                 <div className="flex flex-col ml-2">
                     <span className="font-bold leading-tight">Марка Машины</span>
                     <span className="text-sm opacity-90 uppercase">ID: 123456789</span>
